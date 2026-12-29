@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="414" viewBox="0 0 1000 414" role="img" aria-label="21 anos, 140 contribuições em 1 ano, 44 dias com código, 16 projetos públicos">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="414" viewBox="0 0 1000 414" role="img" aria-label="21 anos, 142 contribuições em 1 ano, 44 dias com código, 16 projetos públicos">
 <style>
 text{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;fill:#f2eff9}
 .n{font-size:52px;font-weight:800;letter-spacing:-1.5px}
@@ -9,7 +9,7 @@ text{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;f
 <rect x="1" y="1" width="998" height="412" rx="32" fill="#16131f" stroke="#3a3255" stroke-width="2"/>
 <text x="44" y="88" class="n">21</text>
 <text x="44" y="119" class="r">anos</text>
-<text x="272" y="88" class="n">140</text>
+<text x="272" y="88" class="n">142</text>
 <text x="272" y="119" class="r">contribuições em 1 ano</text>
 <text x="500" y="88" class="n">44</text>
 <text x="500" y="119" class="r">dias com código</text>
@@ -69,20 +69,20 @@ text{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;f
 <g class="c" style="animation-delay:714ms"><rect x="921.6" y="163.0" width="13.7" height="13.7" rx="4.1" fill="#241f35"/><rect x="921.6" y="180.2" width="13.7" height="13.7" rx="4.1" fill="#c9a6ff"/><rect x="921.6" y="197.4" width="13.7" height="13.7" rx="4.1" fill="#9b5cff"/><rect x="921.6" y="214.6" width="13.7" height="13.7" rx="4.1" fill="#6d3fbf"/><rect x="921.6" y="231.8" width="13.7" height="13.7" rx="4.1" fill="#4a2d80"/><rect x="921.6" y="249.0" width="13.7" height="13.7" rx="4.1" fill="#241f35"/><rect x="921.6" y="266.2" width="13.7" height="13.7" rx="4.1" fill="#6d3fbf"/></g>
 <g class="c" style="animation-delay:728ms"><rect x="938.8" y="163.0" width="13.7" height="13.7" rx="4.1" fill="#241f35"/><rect x="938.8" y="180.2" width="13.7" height="13.7" rx="4.1" fill="#9b5cff"/><rect x="938.8" y="197.4" width="13.7" height="13.7" rx="4.1" fill="#241f35"/></g>
 <clipPath id="b"><rect x="44" y="319.45283018867923" width="912" height="14" rx="7"/></clipPath><g clip-path="url(#b)">
-<rect x="44.0" y="319.45283018867923" width="674.6" height="14" fill="#3178c6"/>
-<rect x="717.6" y="319.45283018867923" width="127.0" height="14" fill="#3572A5"/>
-<rect x="843.6" y="319.45283018867923" width="45.0" height="14" fill="#f1e05a"/>
-<rect x="887.7" y="319.45283018867923" width="44.4" height="14" fill="#663399"/>
-<rect x="931.0" y="319.45283018867923" width="26.0" height="14" fill="#e34c26"/>
+<rect x="44.0" y="319.45283018867923" width="667.5" height="14" fill="#3178c6"/>
+<rect x="710.5" y="319.45283018867923" width="125.7" height="14" fill="#3572A5"/>
+<rect x="835.2" y="319.45283018867923" width="54.1" height="14" fill="#f1e05a"/>
+<rect x="888.4" y="319.45283018867923" width="43.9" height="14" fill="#663399"/>
+<rect x="931.3" y="319.45283018867923" width="25.7" height="14" fill="#e34c26"/>
 </g>
 <circle cx="50" cy="363.80283018867925" r="6" fill="#3178c6"/>
-<text x="64" y="370.45283018867923" class="l">TypeScript <tspan fill="#a8a0bd">73,8%</tspan></text>
+<text x="64" y="370.45283018867923" class="l">TypeScript <tspan fill="#a8a0bd">73%</tspan></text>
 <circle cx="232.4" cy="363.80283018867925" r="6" fill="#3572A5"/>
-<text x="246.4" y="370.45283018867923" class="l">Python <tspan fill="#a8a0bd">13,8%</tspan></text>
+<text x="246.4" y="370.45283018867923" class="l">Python <tspan fill="#a8a0bd">13,7%</tspan></text>
 <circle cx="414.8" cy="363.80283018867925" r="6" fill="#f1e05a"/>
-<text x="428.8" y="370.45283018867923" class="l">JavaScript <tspan fill="#a8a0bd">4,8%</tspan></text>
+<text x="428.8" y="370.45283018867923" class="l">JavaScript <tspan fill="#a8a0bd">5,8%</tspan></text>
 <circle cx="597.2" cy="363.80283018867925" r="6" fill="#663399"/>
-<text x="611.2" y="370.45283018867923" class="l">CSS <tspan fill="#a8a0bd">4,8%</tspan></text>
+<text x="611.2" y="370.45283018867923" class="l">CSS <tspan fill="#a8a0bd">4,7%</tspan></text>
 <circle cx="779.6" cy="363.80283018867925" r="6" fill="#e34c26"/>
 <text x="793.6" y="370.45283018867923" class="l">HTML <tspan fill="#a8a0bd">2,7%</tspan></text>
 </svg>
